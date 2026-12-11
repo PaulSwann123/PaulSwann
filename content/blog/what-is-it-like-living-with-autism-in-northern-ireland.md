@@ -19,7 +19,7 @@ tags:
   - Education
   - Society
   - Northern Ireland
-date: 2026-12-11T21:27:00Z
+date: 2026-12-11T21:28:00Z
 updated: 2026-12-11T21:27:00Z
 featured: true
 draft: false
